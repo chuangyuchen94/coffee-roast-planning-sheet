@@ -1,0 +1,52 @@
+# Coffee roast planning spreadsheet
+
+**Will a late wholesale bag need another batch?** Check a day when you packed both retail and wholesale bags of one coffee. This worksheet separates what you must pack from what you still need to roast.
+
+[Download the Excel worksheet](One-coffee-check.xlsx?raw=true) · [Preview a completed sheet](One-coffee-example.pdf) · [Print the metric exercise in English and French](Shared-roaster-EN-FR.pdf)
+
+The workbook has no macros or external data connections. The PDFs work on paper. All numbers below are fictional.
+
+## Try one change
+
+1. Open the workbook. Set **D8** to **0** to see the initial order. Eight whole-bean and four filter-ground 12 oz bags plus two 5 lb bags weigh 19 lb.
+2. Leave **C12** at 2 lb of usable loose roast, **C13** at 15% expected loss and **C14** at 10 lb green per full batch. Two batches yield the 17 lb you need.
+3. Change **D8** to **1** for one late 5 lb bag. The twelve retail bags stay the same. You now need three wholesale bags and three full batches.
+
+| One coffee | Before | After |
+| --- | ---: | ---: |
+| Bags to fill | 14 | 15 |
+| Total ordered | 19 lb | 24 lb |
+| Roasted weight still needed | 17 lb | 22 lb |
+| Minimum green weight, approximately | 20 lb | 25.8824 lb |
+| Green weight in full batches | 20 lb | 30 lb |
+| Extra roast from those batches | 0 lb | 3.5 lb |
+
+The sheet is deliberately small. Edit the yellow cells for these three packing lines only. Enter loss as a percentage, for example **15%**. Keep separate coffees and delivery windows on separate copies. Count stock only once.
+
+## Test the decision on a past order
+
+The initial plan has no margin. Try changing the expected loss to **16%**. Two 10 lb batches yield 16.8 lb. Even before the call, the plan is 0.2 lb short. The extra bag no longer changes the number of full batches. Restore 15% after the check.
+
+If you work in grams, take the [A4 handout](Shared-roaster-EN-FR.pdf) to the packing bench. Four 250 g bags and three 1 kg bags, less 600 g available, require 3,400 g. At 15% loss two full 2 kg loads cover that exactly. If 100 g of that stock was already promised, you needed a third load all along.
+
+**En français** — [Imprimez la fiche](Shared-roaster-EN-FR.pdf). Reprenez une commande passée. Vérifiez la quantité de café déjà disponible et le nombre de broches avant de confirmer le créneau. Les chiffres servent uniquement à illustrer le calcul.
+
+For either example, check actual yield, existing commitments, time between batches and rest requirements before agreeing to a dispatch date. Full loads are a planning assumption. Follow your own equipment limits and operating procedures.
+
+## Reproduce the numbers
+
+Use the same weight unit throughout. Subtract ready, uncommitted stock from the order and stop at zero. Divide the shortfall by the expected roasted yield of one full load, then round up to a whole number of loads. Surplus here counts only extra coffee from new batches.
+
+The optional Python 3 script uses exact fractions for the calculation. It has no dependencies. Running it with no arguments checks seven examples, including the two cases above. With five arguments it compares a plan before and after an extra order. Supply ordered weight, available roast, green per batch, loss in percent and added weight in that order.
+
+```sh
+python3 check.py
+python3 check.py 19 2 10 15 5
+python3 check.py 4000 600 2000 15 1000
+```
+
+## About this project
+
+I maintain Bag to Batch. The [companion browser exercise](https://bag-to-batch.garden-mite-6103.chatgpt.site/#guide) handles several coffees and splits the packing list by grind. It also presents a proposed paid offline edition. Everything in this repository works independently, without signing up or making a payment.
+
+If this disagrees with a production sheet, an issue with made-up weights and your expected batch count is useful. Please keep customer details, original exports and private order data out of public issues.
