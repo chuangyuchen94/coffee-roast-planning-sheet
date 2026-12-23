@@ -4,7 +4,9 @@
 
 [Download the Excel worksheet](One-coffee-check.xlsx?raw=true) · [Preview a completed sheet](One-coffee-example.pdf) · [Print the metric exercise in English and French](Shared-roaster-EN-FR.pdf)
 
-The workbook has no macros or external data connections. The PDFs work on paper. All numbers below are fictional.
+**Working with several coffees?** [Print the four-lot exercise](Four-lot-check.pdf). The order stays at 20 bags and 17 kg. A customer switches one small bag to a different coffee. Fold back the answer and see if each lot can still cover its orders.
+
+The workbook has no macros or external data connections. The PDFs work on paper. All quantities in these exercises are fictional.
 
 ## Try one change
 
@@ -32,6 +34,12 @@ If you work in grams, take the [A4 handout](Shared-roaster-EN-FR.pdf) to the pac
 **En français** — [Imprimez la fiche](Shared-roaster-EN-FR.pdf). Reprenez une commande passée. Vérifiez la quantité de café déjà disponible et le nombre de broches avant de confirmer le créneau. Les chiffres servent uniquement à illustrer le calcul.
 
 For either example, check actual yield, existing commitments, time between batches and rest requirements before agreeing to a dispatch date. Full loads are a planning assumption. Follow your own equipment limits and operating procedures.
+
+## Check one coffee at a time
+
+For the four-lot exercise, imagine you have 5 kg of green coffee each of A, B, C and D, with a 15% loss and no loose roasted stock. Each coffee starts with four 1 kg bags and one 250 g bag to fill. Then switch the 250 g bag of D to A. You still have the right **total** weight. A is 250 g short while D has 250 g left.
+
+Check the green supply of each coffee separately. The planner shows how much green coffee the order needs. It does not know what green coffee you have on hand. If you can only run full 5 kg loads you would need five loads, including two of A. Only one load of A is available in this example. Finding 250 g of uncommitted roasted A would bring the plan back to four loads.
 
 ## Reproduce the numbers
 
