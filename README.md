@@ -41,6 +41,26 @@ For the four-lot exercise, imagine you have 5 kg of green coffee each of A, B, C
 
 Check the green supply of each coffee separately. The planner shows how much green coffee the order needs. It does not know what green coffee you have on hand. If you can only run full 5 kg loads you would need five loads, including two of A. Only one load of A is available in this example. Finding 250 g of uncommitted roasted A would bring the plan back to four loads.
 
+## Coffee packing worksheet · English and 繁體中文
+
+[Get the editable packing worksheet and two printable PDFs](https://github.com/chuangyuchen94/coffee-roast-planning-sheet/releases/tag/packing-v1). Compare **20 × 227 g bags** with **40 × 113 g bags and two 10 g drip bags**. Both total 4,540 g. Keep the grind and packing lines separate even if the weight matches.
+
+To check the second order in the [companion browser exercise](https://bag-to-batch.garden-mite-6103.chatgpt.site/#guide), choose **Use my orders**. Paste just these two fictional lines in place of the sample.
+
+```csv
+Lot A,40,113,g,Whole bean,Shop
+Lot A,2,10,g,Filter,Drip bag
+```
+
+1. Select **Check rows**, then **Use these orders**. Switch the results to **kg**.
+2. Open **Check settings**. Set **Full green load** to **5** and its **Weight unit** to **kg**. Changing the result display alone leaves the batch size as it was. Set **Default roast loss** to **15** and apply.
+3. In the Lot A row, choose **Adjust**. Enter **280** with **Stock unit** set to **g** and select **Update plan**.
+4. Check the two views. **Roast plan** shows a need for 4.26 kg after stock, 10 g more than a full batch yields. **Pack list** separates the 40 whole-bean bags from the two filter portions. The source label “Drip bag” identifies the second line.
+
+If the drip bags are already packed, leave that line out and keep their stock separate. Check real yields, fill weights and grinding losses before changing a production schedule.
+
+**分裝練習**　下載上方的繁體中文 PDF，或開啟試算表的「繁體中文」分頁。大包改小包，再另加兩包濾掛，總重不變卻要多裝 22 件。所有數量都是模擬範例。若濾掛已有獨立的成品庫存，請分開計算。
+
 ## Reproduce the numbers
 
 Use the same weight unit throughout. Subtract ready, uncommitted stock from the order and stop at zero. Divide the shortfall by the expected roasted yield of one full load, then round up to a whole number of loads. Surplus here counts only extra coffee from new batches.
