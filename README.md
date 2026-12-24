@@ -8,6 +8,15 @@
 
 The workbook has no macros or external data connections. The PDFs work on paper. All quantities in these exercises are fictional.
 
+**Try a case in your browser.** Each link starts with fictional orders. No sign-in or file upload. Open a fresh tab for each case.
+
+| Packing question | What to try |
+| --- | --- |
+| [Can I fit a fourth 250 g bag?](https://bag-to-batch.garden-mite-6103.chatgpt.site/#fourth-bag) | Try 200 g of ready coffee against a 1 kg green load. |
+| [How does 17 kg turn into five batches?](https://bag-to-batch.garden-mite-6103.chatgpt.site/#coffee-switch) | Switch one 250 g bag to a different coffee, then check stock. |
+| [Why do 20 bags and 42 pieces weigh the same?](https://bag-to-batch.garden-mite-6103.chatgpt.site/#repack) | Take out two drip bags. Check the 10 g margin. |
+| [Does one refill tin equal four bags?](https://bag-to-batch.garden-mite-6103.chatgpt.site/#refill) | Compare the packing lists, then add two small bags. |
+
 ## Try one change
 
 1. Open the workbook. Set **D8** to **0** to see the initial order. Eight whole-bean and four filter-ground 12 oz bags plus two 5 lb bags weigh 19 lb.
@@ -45,7 +54,12 @@ Check the green supply of each coffee separately. The planner shows how much gre
 
 [Get the editable packing worksheet and two printable PDFs](https://github.com/chuangyuchen94/coffee-roast-planning-sheet/releases/tag/packing-v1). Compare **20 × 227 g bags** with **40 × 113 g bags and two 10 g drip bags**. Both total 4,540 g. Keep the grind and packing lines separate even if the weight matches.
 
-To check the second order in the [companion browser exercise](https://bag-to-batch.garden-mite-6103.chatgpt.site/#guide), choose **Use my orders**. Paste just these two fictional lines in place of the sample.
+[Open the prepared order](https://bag-to-batch.garden-mite-6103.chatgpt.site/#repack) and click **Leave out drip bags**. One batch now covers the order by just 10 g. Try the same check on a past order using your usual batch size and loss.
+
+<details>
+<summary>Rebuild this example by entering two rows</summary>
+
+Open the [standard planner](https://bag-to-batch.garden-mite-6103.chatgpt.site/#guide) in a new tab, then choose **Use my orders**. Paste just these two fictional lines in place of the sample.
 
 ```csv
 Lot A,40,113,g,Whole bean,Shop
@@ -57,9 +71,11 @@ Lot A,2,10,g,Filter,Drip bag
 3. In the Lot A row, choose **Adjust**. Enter **280** with **Stock unit** set to **g** and select **Update plan**.
 4. Check the two views. **Roast plan** shows a need for 4.26 kg after stock, 10 g more than a full batch yields. **Pack list** separates the 40 whole-bean bags from the two filter portions. The source label “Drip bag” identifies the second line.
 
+</details>
+
 If the drip bags are already packed, leave that line out and keep their stock separate. Check real yields, fill weights and grinding losses before changing a production schedule.
 
-**分裝練習**　下載上方的繁體中文 PDF，或開啟試算表的「繁體中文」分頁。大包改小包，再另加兩包濾掛，總重不變卻要多裝 22 件。所有數量都是模擬範例。若濾掛已有獨立的成品庫存，請分開計算。
+**分裝練習**　[直接試算](https://bag-to-batch.garden-mite-6103.chatgpt.site/#repack)，按 **Leave out drip bags** 後，這一鍋就夠了，還剩 10 公克。也可以下載上方的繁體中文 PDF，或開啟試算表的「繁體中文」分頁。大包改小包，再另加兩包濾掛，總重不變卻要多裝 22 件。所有數量都是模擬範例。若濾掛已有獨立的成品庫存，請分開計算。
 
 ## Reproduce the numbers
 
