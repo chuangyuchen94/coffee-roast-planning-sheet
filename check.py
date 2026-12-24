@@ -14,7 +14,7 @@ class Plan(NamedTuple):
 
 
 def plan(ordered, ready, full_load, loss_percent):
-    """Use one weight unit, one coffee, one window. Loss of 15% is entered as 15."""
+    """Order and stock are net roasted weights. A full load is green. Use 15 for 15% loss."""
     order, stock, green, loss = (Fraction(str(x)) for x in
                                   (ordered, ready, full_load, loss_percent))
     if min(order, stock) < 0 or green <= 0 or not 0 <= loss < 100:
@@ -63,7 +63,7 @@ def number(x):
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("values", nargs="*", type=weight, metavar="NUMBER",
-                        help="Optional: ordered, ready, load, loss percent, extra order.")
+                        help="Optional: net roasted order, ready roast, green load, loss percent, extra roast ordered.")
     args = parser.parse_args()
     if not args.values:
         verify()
@@ -73,7 +73,7 @@ def main():
     order, stock, green, loss, late = args.values
     if not 0 <= loss < 100 or green <= 0:
         parser.error("Loss must be below 100 and full load must be positive.")
-    print("Use the same unit for every weight. Loss is a percent.")
+    print("Use net roasted weights for orders and ready stock. A full load is green. Use one weight unit. Loss is a percent.")
     for label, amount in (("Before", order), ("After", order + late)):
         p = plan(amount, stock, green, loss)
         print(f"{label:6}  roast needed {number(p.shortfall)}, full batches {p.loads}, "

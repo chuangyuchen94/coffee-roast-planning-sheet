@@ -8,6 +8,21 @@
 
 The workbook has no macros or external data connections. The PDFs work on paper. All quantities in these exercises are fictional.
 
+## What does “500 g” mean on the order?
+
+Use the net weight of the **roasted coffee to pack**. A shop might instead sell the roast from 500 g of green coffee. Copying that number into the order column applies roast loss twice.
+
+Assume a fixed 500 g green load, 15% loss, no stock and no packing losses.
+
+| What the customer bought | Roasted weight to enter | Full loads |
+| --- | ---: | ---: |
+| The output of 500 g of green coffee | 425 g in this example | 1 |
+| A bag containing 500 g of roasted coffee | 500 g | 2 |
+
+Weigh the output for a real green-weight sale. If the customer wants five drip bags and the rest whole, set aside the coffee for those five portions, allow for actual processing losses, then weigh what remains. An approximate count of drip bags for the whole roast cannot tell you the fill weight of one bag.
+
+**分装前先核对重量。** 生豆 500 克按假设失重 15% 只出约 425 克熟豆。若订单按生豆计价，先确认实际出豆量和各袋净重。若承诺的是 500 克熟豆，按同样假设一锅还差 75 克。
+
 **Try a case in your browser.** Each link starts with fictional orders. No sign-in or file upload. Open a fresh tab for each case.
 
 | Packing question | What to try |
