@@ -4,6 +4,8 @@
 
 [Download the Excel worksheet](One-coffee-check.xlsx?raw=true) · [Preview a completed sheet](One-coffee-example.pdf) · [Print the metric exercise in English and French](Shared-roaster-EN-FR.pdf)
 
+**En español** · [Diez bolsas, dos perfiles de tueste y un cambio de última hora](ES.md) · [Imprimir el ejercicio de una página](Dos-tandas-ES.pdf)
+
 **Working with several coffees?** [Print the four-lot exercise](Four-lot-check.pdf). The order stays at 20 bags and 17 kg. A customer switches one small bag to a different coffee. Fold back the answer and see if each lot can still cover its orders.
 
 The workbook has no macros or external data connections. The PDFs work on paper. All quantities in these exercises are fictional.
